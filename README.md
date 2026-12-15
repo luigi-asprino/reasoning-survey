@@ -21,6 +21,8 @@ reasoning/
 │   │   ├── data/
 │   │   └── results/
 │   └── fuseki/
+├── competency-question-test/      how many ECMO competency questions pass under each reasoner
+│   └── fuseki/
 ├── loading-time-test/             how much each entailment regime costs at load time
 │   ├── graphdb/
 │   │   ├── code/
@@ -34,6 +36,7 @@ reasoning/
 | [`data/`](data/README.md) | DUL, its lighter variants, DUL 4.3 and d0, shared by all tests. |
 | [`notes/`](notes/README.md) | Notes on DL naming, OWL 2 profiles, GraphDB rulesets as Horn fragments, empirical results and available reasoners. |
 | [`reasoning-capability-test/`](reasoning-capability-test/README.md) | Test KG and query suite to compare entailment regimes (GraphDB, Fuseki); consistency checks; analysis of the ECMO + DUL inconsistencies. |
+| [`competency-question-test/`](competency-question-test/README.md) | The 155 ECMO competency questions run under the Jena reasoners and the compiled profile (Jena 4.9 API). |
 | [`loading-time-test/`](loading-time-test/README.md) | Loading-time and materialisation-size benchmarks, on the test KG and on the ECMO ontology. |
 | [`jena-rule-profile/`](jena-rule-profile/README.md) | Compiles an ontology into forward Jena rules specialised to its axioms (OWL 2 RL subset), so Fuseki can reason on ECMO + DUL; includes the ECMO 0.3.1 profile. |
 

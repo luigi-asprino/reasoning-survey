@@ -1,0 +1,4 @@
+# Atteso: a1 type C ; y p x ; n r m ; g hasParent i ; z x:violation 'cax_dw'
+PREFIX : <http://example.org/t#>
+PREFIX x: <http://example.org/owl2rl#>
+SELECT ?s ?p ?o WHERE { VALUES (?s ?p ?o) { (:a1 a :C) (:y :p :x) (:n :r :m) (:g :hasParent :i) } ?s ?p ?o }

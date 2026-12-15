@@ -1,0 +1,552 @@
+# OWL 2 RL (GraphDB "owl2-rl-optimized") riscritto per Apache Jena GenericRuleReasoner
+# Generato da builtin_owl2-rl-optimized.pie (GraphDB 11.5.0). NON ancora eseguito su Jena.
+# Le triple x:... sono helper interni (equivalenti ai Context di GraphDB) e restano
+# nel grafo inferito; le inconsistenze appaiono come  ?x x:violation 'nome_regola'.
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#>.
+@prefix owl:  <http://www.w3.org/2002/07/owl#>.
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#>.
+@prefix x:    <http://example.org/owl2rl#>.
+
+# ---- Assiomi (306, deduplicati) ----
+[ax1: -> (rdf:type rdf:type rdf:Property)]
+[ax2: -> (rdf:subject rdf:type rdf:Property)]
+[ax3: -> (rdf:predicate rdf:type rdf:Property)]
+[ax4: -> (rdf:object rdf:type rdf:Property)]
+[ax5: -> (rdf:first rdf:type rdf:Property)]
+[ax6: -> (rdf:rest rdf:type rdf:Property)]
+[ax7: -> (rdf:value rdf:type rdf:Property)]
+[ax8: -> (rdf:_1 rdf:type rdf:Property)]
+[ax9: -> (rdf:nil rdf:type rdf:List)]
+[ax10: -> (rdfs:subClassOf rdfs:domain rdfs:Class)]
+[ax11: -> (rdf:Statement rdf:type rdfs:Class)]
+[ax12: -> (rdf:subject rdfs:domain rdf:Statement)]
+[ax13: -> (rdf:predicate rdfs:domain rdf:Statement)]
+[ax14: -> (rdf:object rdfs:domain rdf:Statement)]
+[ax15: -> (rdf:first rdfs:domain rdf:List)]
+[ax16: -> (rdf:rest rdfs:domain rdf:List)]
+[ax17: -> (rdfs:domain rdfs:range rdfs:Class)]
+[ax18: -> (rdfs:range rdfs:range rdfs:Class)]
+[ax19: -> (rdfs:subClassOf rdfs:range rdfs:Class)]
+[ax20: -> (rdf:rest rdfs:range rdf:List)]
+[ax21: -> (rdfs:comment rdfs:range rdfs:Literal)]
+[ax22: -> (rdfs:label rdfs:range rdfs:Literal)]
+[ax23: -> (rdf:Alt rdfs:subClassOf rdfs:Container)]
+[ax24: -> (rdf:Bag rdfs:subClassOf rdfs:Container)]
+[ax25: -> (rdf:Seq rdfs:subClassOf rdfs:Container)]
+[ax26: -> (rdfs:ContainerMembershipProperty rdfs:subClassOf rdf:Property)]
+[ax27: -> (rdfs:isDefinedBy rdfs:subPropertyOf rdfs:seeAlso)]
+[ax28: -> (rdf:XMLLiteral rdf:type rdfs:Datatype)]
+[ax29: -> (rdf:XMLLiteral rdfs:subClassOf rdfs:Literal)]
+[ax30: -> (rdfs:Datatype rdfs:subClassOf rdfs:Class)]
+[ax31: -> (rdf:_1 rdf:type rdfs:ContainerMembershipProperty)]
+[ax32: -> (owl:AllDifferent rdf:type rdfs:Class)]
+[ax33: -> (owl:AllDifferent rdfs:subClassOf rdfs:Resource)]
+[ax34: -> (owl:AllDisjointClasses rdf:type rdfs:Class)]
+[ax35: -> (owl:AllDisjointClasses rdfs:subClassOf rdfs:Resource)]
+[ax36: -> (owl:AllDisjointProperties rdf:type rdfs:Class)]
+[ax37: -> (owl:AllDisjointProperties rdfs:subClassOf rdfs:Resource)]
+[ax38: -> (owl:Annotation rdf:type rdfs:Class)]
+[ax39: -> (owl:Annotation rdfs:subClassOf rdfs:Resource)]
+[ax40: -> (owl:AnnotationProperty rdf:type rdfs:Class)]
+[ax41: -> (owl:AnnotationProperty rdfs:subClassOf rdf:Property)]
+[ax42: -> (owl:AsymmetricProperty rdf:type rdfs:Class)]
+[ax43: -> (owl:AsymmetricProperty rdfs:subClassOf owl:ObjectProperty)]
+[ax44: -> (owl:Axiom rdf:type rdfs:Class)]
+[ax45: -> (owl:Axiom rdfs:subClassOf rdfs:Resource)]
+[ax46: -> (owl:Class rdf:type rdfs:Class)]
+[ax47: -> (owl:Class rdfs:subClassOf rdfs:Class)]
+[ax48: -> (owl:DataRange rdf:type rdfs:Class)]
+[ax49: -> (owl:DataRange rdfs:subClassOf rdfs:Datatype)]
+[ax50: -> (owl:DatatypeProperty rdf:type rdfs:Class)]
+[ax51: -> (owl:DatatypeProperty rdfs:subClassOf rdf:Property)]
+[ax52: -> (owl:DeprecatedClass rdf:type rdfs:Class)]
+[ax53: -> (owl:DeprecatedClass rdfs:subClassOf rdfs:Class)]
+[ax54: -> (owl:DeprecatedProperty rdf:type rdfs:Class)]
+[ax55: -> (owl:DeprecatedProperty rdfs:subClassOf rdf:Property)]
+[ax56: -> (owl:FunctionalProperty rdf:type rdfs:Class)]
+[ax57: -> (owl:FunctionalProperty rdfs:subClassOf rdf:Property)]
+[ax58: -> (owl:InverseFunctionalProperty rdf:type rdfs:Class)]
+[ax59: -> (owl:InverseFunctionalProperty rdfs:subClassOf owl:ObjectProperty)]
+[ax60: -> (owl:IrreflexiveProperty rdf:type rdfs:Class)]
+[ax61: -> (owl:IrreflexiveProperty rdfs:subClassOf owl:ObjectProperty)]
+[ax62: -> (owl:NamedIndividual rdf:type rdfs:Class)]
+[ax63: -> (owl:NamedIndividual rdfs:subClassOf owl:Thing)]
+[ax64: -> (owl:NegativePropertyAssertion rdf:type rdfs:Class)]
+[ax65: -> (owl:NegativePropertyAssertion rdfs:subClassOf rdfs:Resource)]
+[ax66: -> (owl:Nothing rdf:type owl:Class)]
+[ax67: -> (owl:Nothing rdfs:subClassOf owl:Thing)]
+[ax68: -> (owl:ObjectProperty rdf:type rdfs:Class)]
+[ax69: -> (owl:ObjectProperty rdfs:subClassOf rdf:Property)]
+[ax70: -> (owl:Ontology rdf:type rdfs:Class)]
+[ax71: -> (owl:Ontology rdfs:subClassOf rdfs:Resource)]
+[ax72: -> (owl:OntologyProperty rdf:type rdfs:Class)]
+[ax73: -> (owl:OntologyProperty rdfs:subClassOf rdf:Property)]
+[ax74: -> (owl:ReflexiveProperty rdf:type rdfs:Class)]
+[ax75: -> (owl:ReflexiveProperty rdfs:subClassOf owl:ObjectProperty)]
+[ax76: -> (owl:Restriction rdf:type rdfs:Class)]
+[ax77: -> (owl:Restriction rdfs:subClassOf owl:Class)]
+[ax78: -> (owl:SymmetricProperty rdf:type rdfs:Class)]
+[ax79: -> (owl:SymmetricProperty rdfs:subClassOf owl:ObjectProperty)]
+[ax80: -> (owl:Thing rdf:type owl:Class)]
+[ax81: -> (owl:TransitiveProperty rdf:type rdfs:Class)]
+[ax82: -> (owl:TransitiveProperty rdfs:subClassOf owl:ObjectProperty)]
+[ax83: -> (owl:allValuesFrom rdf:type rdf:Property)]
+[ax84: -> (owl:allValuesFrom rdfs:domain owl:Restriction)]
+[ax85: -> (owl:allValuesFrom rdfs:range rdfs:Class)]
+[ax86: -> (owl:annotatedProperty rdf:type rdf:Property)]
+[ax87: -> (owl:annotatedSource rdf:type rdf:Property)]
+[ax88: -> (owl:annotatedTarget rdf:type rdf:Property)]
+[ax89: -> (owl:assertionProperty rdf:type rdf:Property)]
+[ax90: -> (owl:assertionProperty rdfs:domain owl:NegativePropertyAssertion)]
+[ax91: -> (owl:backwardCompatibleWith rdf:type owl:AnnotationProperty)]
+[ax92: -> (owl:backwardCompatibleWith rdf:type owl:OntologyProperty)]
+[ax93: -> (owl:backwardCompatibleWith rdfs:domain owl:Ontology)]
+[ax94: -> (owl:backwardCompatibleWith rdfs:range owl:Ontology)]
+[ax95: -> (owl:bottomDataProperty rdf:type owl:DatatypeProperty)]
+[ax96: -> (owl:bottomDataProperty rdfs:domain owl:Thing)]
+[ax97: -> (owl:bottomDataProperty rdfs:range rdfs:Literal)]
+[ax98: -> (owl:bottomObjectProperty rdf:type owl:ObjectProperty)]
+[ax99: -> (owl:bottomObjectProperty rdfs:domain owl:Thing)]
+[ax100: -> (owl:bottomObjectProperty rdfs:range owl:Thing)]
+[ax101: -> (owl:cardinality rdf:type rdf:Property)]
+[ax102: -> (owl:cardinality rdfs:domain owl:Restriction)]
+[ax103: -> (owl:cardinality rdfs:range xsd:nonNegativeInteger)]
+[ax104: -> (owl:complementOf rdf:type rdf:Property)]
+[ax105: -> (owl:complementOf rdfs:domain owl:Class)]
+[ax106: -> (owl:complementOf rdfs:range owl:Class)]
+[ax107: -> (owl:datatypeComplementOf rdf:type rdf:Property)]
+[ax108: -> (owl:datatypeComplementOf rdfs:domain rdfs:Datatype)]
+[ax109: -> (owl:datatypeComplementOf rdfs:range rdfs:Datatype)]
+[ax110: -> (owl:deprecated rdf:type owl:AnnotationProperty)]
+[ax111: -> (owl:differentFrom rdf:type rdf:Property)]
+[ax112: -> (owl:differentFrom rdfs:domain owl:Thing)]
+[ax113: -> (owl:differentFrom rdfs:range owl:Thing)]
+[ax114: -> (owl:disjointUnionOf rdf:type rdf:Property)]
+[ax115: -> (owl:disjointUnionOf rdfs:domain owl:Class)]
+[ax116: -> (owl:disjointUnionOf rdfs:range rdf:List)]
+[ax117: -> (owl:disjointWith rdf:type rdf:Property)]
+[ax118: -> (owl:disjointWith rdfs:domain owl:Class)]
+[ax119: -> (owl:disjointWith rdfs:range owl:Class)]
+[ax120: -> (owl:distinctMembers rdf:type rdf:Property)]
+[ax121: -> (owl:distinctMembers rdfs:domain owl:AllDifferent)]
+[ax122: -> (owl:distinctMembers rdfs:range rdf:List)]
+[ax123: -> (owl:equivalentClass rdf:type rdf:Property)]
+[ax124: -> (owl:equivalentClass rdfs:domain rdfs:Class)]
+[ax125: -> (owl:equivalentClass rdfs:range rdfs:Class)]
+[ax126: -> (owl:equivalentProperty rdf:type rdf:Property)]
+[ax127: -> (owl:hasKey rdf:type rdf:Property)]
+[ax128: -> (owl:hasKey rdfs:domain owl:Class)]
+[ax129: -> (owl:hasKey rdfs:range rdf:List)]
+[ax130: -> (owl:hasSelf rdf:type rdf:Property)]
+[ax131: -> (owl:hasSelf rdfs:domain owl:Restriction)]
+[ax132: -> (owl:hasValue rdf:type rdf:Property)]
+[ax133: -> (owl:hasValue rdfs:domain owl:Restriction)]
+[ax134: -> (owl:imports rdf:type owl:OntologyProperty)]
+[ax135: -> (owl:imports rdfs:domain owl:Ontology)]
+[ax136: -> (owl:imports rdfs:range owl:Ontology)]
+[ax137: -> (owl:incompatibleWith rdf:type owl:AnnotationProperty)]
+[ax138: -> (owl:incompatibleWith rdf:type owl:OntologyProperty)]
+[ax139: -> (owl:incompatibleWith rdfs:domain owl:Ontology)]
+[ax140: -> (owl:incompatibleWith rdfs:range owl:Ontology)]
+[ax141: -> (owl:intersectionOf rdf:type rdf:Property)]
+[ax142: -> (owl:intersectionOf rdfs:domain rdfs:Class)]
+[ax143: -> (owl:intersectionOf rdfs:range rdf:List)]
+[ax144: -> (owl:inverseOf rdf:type rdf:Property)]
+[ax145: -> (owl:inverseOf rdfs:domain owl:ObjectProperty)]
+[ax146: -> (owl:inverseOf rdfs:range owl:ObjectProperty)]
+[ax147: -> (owl:maxCardinality rdf:type rdf:Property)]
+[ax148: -> (owl:maxCardinality rdfs:domain owl:Restriction)]
+[ax149: -> (owl:maxCardinality rdfs:range xsd:nonNegativeInteger)]
+[ax150: -> (owl:maxQualifiedCardinality rdf:type rdf:Property)]
+[ax151: -> (owl:maxQualifiedCardinality rdfs:domain owl:Restriction)]
+[ax152: -> (owl:maxQualifiedCardinality rdfs:range xsd:nonNegativeInteger)]
+[ax153: -> (owl:members rdf:type rdf:Property)]
+[ax154: -> (owl:members rdfs:range rdf:List)]
+[ax155: -> (owl:minCardinality rdf:type rdf:Property)]
+[ax156: -> (owl:minCardinality rdfs:domain owl:Restriction)]
+[ax157: -> (owl:minCardinality rdfs:range xsd:nonNegativeInteger)]
+[ax158: -> (owl:minQualifiedCardinality rdf:type rdf:Property)]
+[ax159: -> (owl:minQualifiedCardinality rdfs:domain owl:Restriction)]
+[ax160: -> (owl:minQualifiedCardinality rdfs:range xsd:nonNegativeInteger)]
+[ax161: -> (owl:onClass rdf:type rdf:Property)]
+[ax162: -> (owl:onClass rdfs:domain owl:Restriction)]
+[ax163: -> (owl:onClass rdfs:range owl:Class)]
+[ax164: -> (owl:onDataRange rdf:type rdf:Property)]
+[ax165: -> (owl:onDataRange rdfs:domain owl:Restriction)]
+[ax166: -> (owl:onDataRange rdfs:range rdfs:Datatype)]
+[ax167: -> (owl:onDatatype rdf:type rdf:Property)]
+[ax168: -> (owl:onDatatype rdfs:domain rdfs:Datatype)]
+[ax169: -> (owl:onDatatype rdfs:range rdfs:Datatype)]
+[ax170: -> (owl:oneOf rdf:type rdf:Property)]
+[ax171: -> (owl:oneOf rdfs:domain rdfs:Class)]
+[ax172: -> (owl:oneOf rdfs:range rdf:List)]
+[ax173: -> (owl:onProperty rdf:type rdf:Property)]
+[ax174: -> (owl:onProperty rdfs:domain owl:Restriction)]
+[ax175: -> (owl:onProperties rdf:type rdf:Property)]
+[ax176: -> (owl:onProperties rdfs:domain owl:Restriction)]
+[ax177: -> (owl:onProperties rdfs:range rdf:List)]
+[ax178: -> (owl:priorVersion rdf:type owl:AnnotationProperty)]
+[ax179: -> (owl:priorVersion rdf:type owl:OntologyProperty)]
+[ax180: -> (owl:priorVersion rdfs:domain owl:Ontology)]
+[ax181: -> (owl:priorVersion rdfs:range owl:Ontology)]
+[ax182: -> (owl:propertyChainAxiom rdf:type rdf:Property)]
+[ax183: -> (owl:propertyChainAxiom rdfs:domain owl:ObjectProperty)]
+[ax184: -> (owl:propertyChainAxiom rdfs:range rdf:List)]
+[ax185: -> (owl:propertyDisjointWith rdf:type rdf:Property)]
+[ax186: -> (owl:qualifiedCardinality rdf:type rdf:Property)]
+[ax187: -> (owl:qualifiedCardinality rdfs:domain owl:Restriction)]
+[ax188: -> (owl:qualifiedCardinality rdfs:range xsd:nonNegativeInteger)]
+[ax189: -> (owl:sameAs rdf:type rdf:Property)]
+[ax190: -> (owl:sameAs rdfs:domain owl:Thing)]
+[ax191: -> (owl:sameAs rdfs:range owl:Thing)]
+[ax192: -> (owl:someValuesFrom rdf:type rdf:Property)]
+[ax193: -> (owl:someValuesFrom rdfs:domain owl:Restriction)]
+[ax194: -> (owl:someValuesFrom rdfs:range rdfs:Class)]
+[ax195: -> (owl:sourceIndividual rdf:type rdf:Property)]
+[ax196: -> (owl:sourceIndividual rdfs:domain owl:NegativePropertyAssertion)]
+[ax197: -> (owl:sourceIndividual rdfs:range owl:Thing)]
+[ax198: -> (owl:targetIndividual rdf:type rdf:Property)]
+[ax199: -> (owl:targetIndividual rdfs:domain owl:NegativePropertyAssertion)]
+[ax200: -> (owl:targetIndividual rdfs:range owl:Thing)]
+[ax201: -> (owl:targetValue rdf:type rdf:Property)]
+[ax202: -> (owl:targetValue rdfs:domain owl:NegativePropertyAssertion)]
+[ax203: -> (owl:targetValue rdfs:range rdfs:Literal)]
+[ax204: -> (owl:topDataProperty rdf:type owl:DatatypeProperty)]
+[ax205: -> (owl:topDataProperty rdfs:domain owl:Thing)]
+[ax206: -> (owl:topDataProperty rdfs:range rdfs:Literal)]
+[ax207: -> (owl:topObjectProperty rdf:type rdf:ObjectProperty)]
+[ax208: -> (owl:topObjectProperty rdfs:domain owl:Thing)]
+[ax209: -> (owl:topObjectProperty rdfs:range owl:Thing)]
+[ax210: -> (owl:unionOf rdf:type rdf:Property)]
+[ax211: -> (owl:unionOf rdfs:domain rdfs:Class)]
+[ax212: -> (owl:unionOf rdfs:range rdf:List)]
+[ax213: -> (owl:versionInfo rdf:type owl:AnnotationProperty)]
+[ax214: -> (owl:versionIRI rdf:type owl:OntologyProperty)]
+[ax215: -> (owl:versionIRI rdfs:domain owl:Ontology)]
+[ax216: -> (owl:versionIRI rdfs:range owl:Ontology)]
+[ax217: -> (owl:withRestrictions rdf:type rdf:Property)]
+[ax218: -> (owl:withRestrictions rdfs:domain rdfs:Datatype)]
+[ax219: -> (owl:withRestrictions rdfs:range rdf:List)]
+[ax220: -> (xsd:anyURI rdf:type rdfs:Datatype)]
+[ax221: -> (xsd:anyURI rdfs:subClassOf rdfs:Literal)]
+[ax222: -> (xsd:base64Binary rdf:type rdfs:Datatype)]
+[ax223: -> (xsd:base64Binary rdfs:subClassOf rdfs:Literal)]
+[ax224: -> (xsd:boolean rdf:type rdfs:Datatype)]
+[ax225: -> (xsd:boolean rdfs:subClassOf rdfs:Literal)]
+[ax226: -> (xsd:byte rdf:type rdfs:Datatype)]
+[ax227: -> (xsd:byte rdfs:subClassOf rdfs:Literal)]
+[ax228: -> (xsd:dateTime rdf:type rdfs:Datatype)]
+[ax229: -> (xsd:dateTime rdfs:subClassOf rdfs:Literal)]
+[ax230: -> (xsd:dateTimeStamp rdf:type rdfs:Datatype)]
+[ax231: -> (xsd:dateTimeStamp rdfs:subClassOf rdfs:Literal)]
+[ax232: -> (xsd:decimal rdf:type rdfs:Datatype)]
+[ax233: -> (xsd:decimal rdfs:subClassOf rdfs:Literal)]
+[ax234: -> (xsd:double rdf:type rdfs:Datatype)]
+[ax235: -> (xsd:double rdfs:subClassOf rdfs:Literal)]
+[ax236: -> (xsd:float rdf:type rdfs:Datatype)]
+[ax237: -> (xsd:float rdfs:subClassOf rdfs:Literal)]
+[ax238: -> (xsd:hexBinary rdf:type rdfs:Datatype)]
+[ax239: -> (xsd:hexBinary rdfs:subClassOf rdfs:Literal)]
+[ax240: -> (xsd:int rdf:type rdfs:Datatype)]
+[ax241: -> (xsd:int rdfs:subClassOf rdfs:Literal)]
+[ax242: -> (xsd:integer rdf:type rdfs:Datatype)]
+[ax243: -> (xsd:integer rdfs:subClassOf rdfs:Literal)]
+[ax244: -> (xsd:language rdf:type rdfs:Datatype)]
+[ax245: -> (xsd:language rdfs:subClassOf rdfs:Literal)]
+[ax246: -> (xsd:long rdf:type rdfs:Datatype)]
+[ax247: -> (xsd:long rdfs:subClassOf rdfs:Literal)]
+[ax248: -> (xsd:Name rdf:type rdfs:Datatype)]
+[ax249: -> (xsd:Name rdfs:subClassOf rdfs:Literal)]
+[ax250: -> (xsd:NCName rdf:type rdfs:Datatype)]
+[ax251: -> (xsd:NCName rdfs:subClassOf rdfs:Literal)]
+[ax252: -> (xsd:negativeInteger rdf:type rdfs:Datatype)]
+[ax253: -> (xsd:negativeInteger rdfs:subClassOf rdfs:Literal)]
+[ax254: -> (xsd:NMTOKEN rdf:type rdfs:Datatype)]
+[ax255: -> (xsd:NMTOKEN rdfs:subClassOf rdfs:Literal)]
+[ax256: -> (xsd:nonNegativeInteger rdf:type rdfs:Datatype)]
+[ax257: -> (xsd:nonNegativeInteger rdfs:subClassOf rdfs:Literal)]
+[ax258: -> (xsd:nonPositiveInteger rdf:type rdfs:Datatype)]
+[ax259: -> (xsd:nonPositiveInteger rdfs:subClassOf rdfs:Literal)]
+[ax260: -> (xsd:normalizedString rdf:type rdfs:Datatype)]
+[ax261: -> (xsd:normalizedString rdfs:subClassOf rdfs:Literal)]
+[ax262: -> (rdf:PlainLiteral rdf:type rdfs:Datatype)]
+[ax263: -> (rdf:PlainLiteral rdfs:subClassOf rdfs:Literal)]
+[ax264: -> (xsd:positiveInteger rdf:type rdfs:Datatype)]
+[ax265: -> (xsd:positiveInteger rdfs:subClassOf rdfs:Literal)]
+[ax266: -> (owl:rational rdf:type rdfs:Datatype)]
+[ax267: -> (owl:rational rdfs:subClassOf rdfs:Literal)]
+[ax268: -> (owl:real rdf:type rdfs:Datatype)]
+[ax269: -> (owl:real rdfs:subClassOf rdfs:Literal)]
+[ax270: -> (xsd:short rdf:type rdfs:Datatype)]
+[ax271: -> (xsd:short rdfs:subClassOf rdfs:Literal)]
+[ax272: -> (xsd:string rdf:type rdfs:Datatype)]
+[ax273: -> (xsd:string rdfs:subClassOf rdfs:Literal)]
+[ax274: -> (xsd:token rdf:type rdfs:Datatype)]
+[ax275: -> (xsd:token rdfs:subClassOf rdfs:Literal)]
+[ax276: -> (xsd:unsignedByte rdf:type rdfs:Datatype)]
+[ax277: -> (xsd:unsignedByte rdfs:subClassOf rdfs:Literal)]
+[ax278: -> (xsd:unsignedInt rdf:type rdfs:Datatype)]
+[ax279: -> (xsd:unsignedInt rdfs:subClassOf rdfs:Literal)]
+[ax280: -> (xsd:unsignedLong rdf:type rdfs:Datatype)]
+[ax281: -> (xsd:unsignedLong rdfs:subClassOf rdfs:Literal)]
+[ax282: -> (xsd:unsignedShort rdf:type rdfs:Datatype)]
+[ax283: -> (xsd:unsignedShort rdfs:subClassOf rdfs:Literal)]
+[ax284: -> (rdf:langRange rdf:type owl:DatatypeProperty)]
+[ax285: -> (rdf:langRange rdfs:range rdfs:Literal)]
+[ax286: -> (xsd:length rdf:type owl:DatatypeProperty)]
+[ax287: -> (xsd:length rdfs:range rdfs:Literal)]
+[ax288: -> (xsd:maxExclusive rdf:type owl:DatatypeProperty)]
+[ax289: -> (xsd:maxExclusive rdfs:range rdfs:Literal)]
+[ax290: -> (xsd:maxInclusive rdf:type owl:DatatypeProperty)]
+[ax291: -> (xsd:maxInclusive rdfs:range rdfs:Literal)]
+[ax292: -> (xsd:maxLength rdf:type owl:DatatypeProperty)]
+[ax293: -> (xsd:maxLength rdfs:range rdfs:Literal)]
+[ax294: -> (xsd:minExclusive rdf:type owl:DatatypeProperty)]
+[ax295: -> (xsd:minExclusive rdfs:range rdfs:Literal)]
+[ax296: -> (xsd:minInclusive rdf:type owl:DatatypeProperty)]
+[ax297: -> (xsd:minInclusive rdfs:range rdfs:Literal)]
+[ax298: -> (xsd:minLength rdf:type owl:DatatypeProperty)]
+[ax299: -> (xsd:minLength rdfs:range rdfs:Literal)]
+[ax300: -> (xsd:pattern rdf:type owl:DatatypeProperty)]
+[ax301: -> (xsd:pattern rdfs:range rdfs:Literal)]
+[ax302: -> (rdfs:comment rdf:type owl:AnnotationProperty)]
+[ax303: -> (rdfs:isDefinedBy rdf:type owl:AnnotationProperty)]
+[ax304: -> (rdfs:label rdf:type owl:AnnotationProperty)]
+[ax305: -> (rdfs:Literal rdf:type rdfs:Datatype)]
+[ax306: -> (rdfs:seeAlso rdf:type owl:AnnotationProperty)]
+
+# ===================================================================
+# Regole (traduzione di builtin_owl2-rl-optimized.pie)
+# - [Constraint a != b]  ->  notEqual(?a, ?b)
+# - [Cut]                ->  omesso (ottimizzazione di GraphDB)
+# - [Context <onto:_x>]  ->  predicati ausiliari x:... (restano nel grafo inferito)
+# - Consistency: regola  ->  tripla  ?x x:violation 'nome_regola'
+# - notLiteral(...)      ->  evita soggetti letterali nelle triple derivate
+# ===================================================================
+
+# ---- identita' / differenza ----
+[eq_diff1: (?a owl:sameAs ?b) (?a owl:differentFrom ?b)
+    -> (?a x:violation 'eq_diff1')]
+
+[owl_allDiff1: (?a rdf:type owl:AllDifferent) (?a owl:members ?b)
+    -> (?a x:distinct ?b)]
+# NB: il .pie usa 'owl:distinctmembers' (minuscolo, refuso); qui il termine corretto
+[owl_allDiff2: (?a rdf:type owl:AllDifferent) (?a owl:distinctMembers ?b)
+    -> (?a x:distinct ?b)]
+[owl_allDiff3: (?a x:distinct ?b) (?b rdf:rest ?c) notEqual(?c, rdf:nil)
+    -> (?a x:distinct ?c)]
+[owl_allDiff: (?a x:distinct ?b) (?b rdf:first ?d) (?d owl:sameAs ?e)
+    (?c rdf:first ?e) (?a x:distinct ?c) notEqual(?b, ?c)
+    -> (?a x:violation 'owl_allDiff')]
+
+# ---- proprieta' ----
+[prp_dom: (?a rdfs:domain ?b) (?c ?a ?d) -> (?c rdf:type ?b)]
+[prp_rng: (?a rdfs:range ?b) (?c ?a ?d) notLiteral(?d) -> (?d rdf:type ?b)]
+
+[prp_fp: (?a rdf:type owl:FunctionalProperty) (?b ?a ?c) (?b ?a ?d)
+    notEqual(?c, ?d) notLiteral(?c) notLiteral(?d)
+    -> (?c owl:sameAs ?d)]
+[prp_ifp: (?a rdf:type owl:InverseFunctionalProperty) (?b ?a ?c) (?d ?a ?c)
+    notEqual(?b, ?d)
+    -> (?b owl:sameAs ?d)]
+
+[prp_irp: (?a rdf:type owl:IrreflexiveProperty) (?b ?a ?b)
+    -> (?b x:violation 'prp_irp')]
+[prp_symp: (?a rdf:type owl:SymmetricProperty) (?b ?a ?c) notLiteral(?c)
+    -> (?c ?a ?b)]
+[prp_asyp: (?a rdf:type owl:AsymmetricProperty) (?b ?a ?c) (?c ?a ?b)
+    -> (?b x:violation 'prp_asyp')]
+[prp_trp: (?a rdf:type owl:TransitiveProperty) (?b ?a ?c) (?c ?a ?d)
+    -> (?b ?a ?d)]
+
+[prp_spo1: (?a rdfs:subPropertyOf ?b) (?c ?a ?d) -> (?c ?b ?d)]
+
+# property chain: GraphDB usa triple con la cella della lista come predicato
+# (context _checkChain); in Jena reifico la coppia (from,to) per ogni cella
+[prp_spo2_3: (?a rdf:first ?b) (?a rdf:rest rdf:nil) (?c ?b ?d)
+    makeSkolem(?t, ?a, ?c, ?d)
+    -> (?t x:chainCell ?a) (?t x:chainFrom ?c) (?t x:chainTo ?d)]
+[prp_spo2_2: (?a rdf:first ?b) (?a rdf:rest ?r) notEqual(?r, rdf:nil)
+    (?d ?b ?e) (?u x:chainCell ?r) (?u x:chainFrom ?e) (?u x:chainTo ?f)
+    makeSkolem(?t, ?a, ?d, ?f)
+    -> (?t x:chainCell ?a) (?t x:chainFrom ?d) (?t x:chainTo ?f)]
+[prp_spo2_1: (?p owl:propertyChainAxiom ?l) (?t x:chainCell ?l)
+    (?t x:chainFrom ?c) (?t x:chainTo ?d) notLiteral(?d)
+    -> (?c ?p ?d)]
+
+[prp_eqp1: (?a owl:equivalentProperty ?b) (?c ?a ?d) -> (?c ?b ?d)]
+[prp_eqp2: (?a owl:equivalentProperty ?b) (?c ?b ?d) -> (?c ?a ?d)]
+
+[prp_pdw: (?a owl:propertyDisjointWith ?b) (?c ?a ?d) (?c ?b ?d)
+    -> (?c x:violation 'prp_pdw')]
+
+[owl_allDisjProp1: (?a rdf:type owl:AllDisjointProperties) (?a owl:members ?b)
+    -> (?a x:adpList ?b)]
+[owl_allDisjProp2: (?a x:adpList ?b) (?b rdf:rest ?c) notEqual(?c, rdf:nil)
+    -> (?a x:adpList ?c)]
+[owl_allDisjProp3: (?a x:adpList ?b) (?a x:adpList ?c)
+    (?b rdf:first ?d) (?c rdf:first ?e) notEqual(?e, ?d)
+    -> (?d owl:propertyDisjointWith ?e)]
+
+[prp_inv1: (?a owl:inverseOf ?b) (?c ?a ?d) notLiteral(?d) -> (?d ?b ?c)]
+[prp_inv2: (?a owl:inverseOf ?b) (?c ?b ?d) notLiteral(?d) -> (?d ?a ?c)]
+
+# owl:hasKey. Differenza rispetto al .pie: le liste sono legate alla classe
+# che le dichiara (x:keyList), cosi' una cella di una chiave di un'altra classe
+# non puo' produrre sameAs spurie.
+[prp_key_0a: (?a owl:hasKey ?l) -> (?a x:keyList ?l)]
+[prp_key_0b: (?a x:keyList ?l) (?l rdf:rest ?r) notEqual(?r, rdf:nil)
+    -> (?a x:keyList ?r)]
+[prp_key_3: (?a x:keyList ?e) (?e rdf:first ?f) (?e rdf:rest rdf:nil)
+    (?c rdf:type ?a) (?d rdf:type ?a) notEqual(?c, ?d)
+    (?c ?f ?g) (?d ?f ?g) makeSkolem(?t, ?a, ?e, ?c, ?d)
+    -> (?t x:keyClass ?a) (?t x:keyCell ?e) (?t x:keyFrom ?c) (?t x:keyTo ?d)]
+[prp_key_2: (?a x:keyList ?e) (?e rdf:first ?f) (?e rdf:rest ?r)
+    notEqual(?r, rdf:nil)
+    (?u x:keyClass ?a) (?u x:keyCell ?r) (?u x:keyFrom ?c) (?u x:keyTo ?d)
+    (?c ?f ?g) (?d ?f ?g) makeSkolem(?t, ?a, ?e, ?c, ?d)
+    -> (?t x:keyClass ?a) (?t x:keyCell ?e) (?t x:keyFrom ?c) (?t x:keyTo ?d)]
+[prp_key_1: (?a owl:hasKey ?l) (?t x:keyClass ?a) (?t x:keyCell ?l)
+    (?t x:keyFrom ?c) (?t x:keyTo ?d)
+    -> (?c owl:sameAs ?d)]
+
+[prp_npa1: (?a owl:sourceIndividual ?b) (?a owl:assertionProperty ?c)
+    (?a owl:targetIndividual ?d) (?b ?c ?d)
+    -> (?b x:violation 'prp_npa1')]
+[prp_npa2: (?a owl:sourceIndividual ?b) (?a owl:assertionProperty ?c)
+    (?a owl:targetValue ?d) (?b ?c ?d)
+    -> (?b x:violation 'prp_npa2')]
+
+# ---- classi ----
+[cls_nothing2: (?a rdf:type owl:Nothing) -> (?a x:violation 'cls_nothing2')]
+
+# cls-int1 (intersectionOf: appartenere a tutte le classi => appartenere all'intersezione)
+[owl_typeByIntersect_2: (?a rdf:first ?b) (?a rdf:rest rdf:nil) (?c rdf:type ?b)
+    -> (?c x:allTypes ?a)]
+[owl_typeByIntersect_3: (?a rdf:first ?b) (?a rdf:rest ?r) notEqual(?r, rdf:nil)
+    (?d x:allTypes ?r) (?d rdf:type ?b)
+    -> (?d x:allTypes ?a)]
+[owl_typeByIntersect_1: (?a x:allTypes ?b) (?c owl:intersectionOf ?b)
+    -> (?a rdf:type ?c)]
+
+[cls_com: (?a owl:complementOf ?b) (?c rdf:type ?a) (?c rdf:type ?b)
+    -> (?c x:violation 'cls_com')]
+
+[cls_svf1: (?a owl:someValuesFrom ?b) (?a owl:onProperty ?c)
+    (?e rdf:type ?b) (?d ?c ?e)
+    -> (?d rdf:type ?a)]
+[cls_svf2: (?a owl:someValuesFrom owl:Thing) (?a owl:onProperty ?b) (?c ?b ?d)
+    -> (?c rdf:type ?a)]
+[cls_avf: (?a owl:allValuesFrom ?b) (?a owl:onProperty ?c)
+    (?d rdf:type ?a) (?d ?c ?e) notLiteral(?e)
+    -> (?e rdf:type ?b)]
+[cls_hv1: (?a owl:hasValue ?b) (?a owl:onProperty ?c) (?d rdf:type ?a)
+    -> (?d ?c ?b)]
+[cls_hv2: (?a owl:hasValue ?b) (?a owl:onProperty ?c) (?d ?c ?b)
+    -> (?d rdf:type ?a)]
+
+# Cardinalita': come nel .pie, il match e' sul letterale tipizzato xsd:nonNegativeInteger
+[cls_maxc1: (?a owl:maxCardinality '0'^^xsd:nonNegativeInteger)
+    (?a owl:onProperty ?b) (?c rdf:type ?a) (?c ?b ?d)
+    -> (?c x:violation 'cls_maxc1')]
+[cls_maxc2: (?a owl:maxCardinality '1'^^xsd:nonNegativeInteger)
+    (?a owl:onProperty ?b) (?c rdf:type ?a) (?c ?b ?d) (?c ?b ?e)
+    notEqual(?d, ?e) notLiteral(?d) notLiteral(?e)
+    -> (?d owl:sameAs ?e)]
+[cls_maxqc1: (?a owl:maxQualifiedCardinality '0'^^xsd:nonNegativeInteger)
+    (?a owl:onProperty ?b) (?a owl:onClass ?c)
+    (?d rdf:type ?a) (?d ?b ?e) (?e rdf:type ?c)
+    -> (?d x:violation 'cls_maxqc1')]
+[cls_maxqc2: (?a owl:maxQualifiedCardinality '0'^^xsd:nonNegativeInteger)
+    (?a owl:onClass owl:Thing) (?a owl:onProperty ?b)
+    (?c rdf:type ?a) (?c ?b ?d)
+    -> (?c x:violation 'cls_maxqc2')]
+[cls_maxqc3: (?a owl:maxQualifiedCardinality '1'^^xsd:nonNegativeInteger)
+    (?a owl:onProperty ?b) (?a owl:onClass ?c)
+    (?d rdf:type ?a) (?d ?b ?e) (?e rdf:type ?c) (?d ?b ?f) (?f rdf:type ?c)
+    notEqual(?e, ?f)
+    -> (?e owl:sameAs ?f)]
+[cls_maxqc4: (?a owl:maxQualifiedCardinality '1'^^xsd:nonNegativeInteger)
+    (?a owl:onClass owl:Thing) (?a owl:onProperty ?b)
+    (?c rdf:type ?a) (?c ?b ?d) (?c ?b ?e) notEqual(?d, ?e)
+    notLiteral(?d) notLiteral(?e)
+    -> (?d owl:sameAs ?e)]
+
+[cls_oo_1: (?a owl:oneOf ?b) -> (?a x:oneOf ?b)]
+[cls_oo_2: (?a x:oneOf ?b) (?b rdf:first ?c) notLiteral(?c) -> (?c rdf:type ?a)]
+[cls_oo_3: (?a x:oneOf ?b) (?b rdf:rest ?d) notEqual(?d, rdf:nil)
+    -> (?a x:oneOf ?d)]
+
+# ---- assiomi di classe ----
+[cax_sco: (?a rdfs:subClassOf ?b) notEqual(?a, ?b) (?c rdf:type ?a)
+    -> (?c rdf:type ?b)]
+[cax_eqc1: (?a owl:equivalentClass ?b) notEqual(?a, ?b) (?c rdf:type ?a)
+    -> (?c rdf:type ?b)]
+[cax_eqc2: (?a owl:equivalentClass ?b) notEqual(?a, ?b) (?c rdf:type ?b)
+    -> (?c rdf:type ?a)]
+[cax_dw: (?a owl:disjointWith ?b) (?c rdf:type ?a) (?c rdf:type ?b)
+    -> (?c x:violation 'cax_dw')]
+
+[owl_allDisjClasses1: (?a rdf:type owl:AllDisjointClasses) (?a owl:members ?b)
+    -> (?a x:adcList ?b)]
+[owl_allDisjClasses2: (?a x:adcList ?b) (?b rdf:rest ?c) notEqual(?c, rdf:nil)
+    -> (?a x:adcList ?c)]
+[owl_allDisjClasses3: (?a x:adcList ?b) (?a x:adcList ?c)
+    (?b rdf:first ?d) (?c rdf:first ?e) notEqual(?e, ?d)
+    -> (?d owl:disjointWith ?e)]
+
+# ---- schema (scm-*) ----
+[scm_cls: (?a rdf:type owl:Class)
+    -> (?a rdfs:subClassOf ?a) (?a owl:equivalentClass ?a)
+       (?a rdfs:subClassOf owl:Thing) (owl:Nothing rdfs:subClassOf ?a)]
+[scm_sco: (?a rdfs:subClassOf ?b) (?b rdfs:subClassOf ?c) -> (?a rdfs:subClassOf ?c)]
+[scm_eqc1: (?a owl:equivalentClass ?b) notEqual(?a, ?b)
+    -> (?a rdfs:subClassOf ?b) (?b rdfs:subClassOf ?a)]
+[scm_eqc2: (?a rdfs:subClassOf ?b) notEqual(?a, ?b) (?b rdfs:subClassOf ?a)
+    -> (?a owl:equivalentClass ?b)]
+[scm_op: (?a rdf:type owl:ObjectProperty)
+    -> (?a rdfs:subPropertyOf ?a) (?a owl:equivalentProperty ?a)]
+[scm_dp: (?a rdf:type owl:DatatypeProperty)
+    -> (?a rdfs:subPropertyOf ?a) (?a owl:equivalentProperty ?a)]
+[scm_spo: (?a rdfs:subPropertyOf ?b) (?b rdfs:subPropertyOf ?c)
+    -> (?a rdfs:subPropertyOf ?c)]
+[scm_eqp1: (?a owl:equivalentProperty ?b) notEqual(?a, ?b)
+    -> (?a rdfs:subPropertyOf ?b) (?b rdfs:subPropertyOf ?a)]
+[scm_eqp2: (?a rdfs:subPropertyOf ?b) notEqual(?a, ?b) (?b rdfs:subPropertyOf ?a)
+    -> (?a owl:equivalentProperty ?b)]
+[scm_dom1: (?a rdfs:domain ?b) (?b rdfs:subClassOf ?c) -> (?a rdfs:domain ?c)]
+[scm_dom2: (?a rdfs:domain ?b) (?c rdfs:subPropertyOf ?a) -> (?c rdfs:domain ?b)]
+[scm_rng1: (?a rdfs:range ?b) (?b rdfs:subClassOf ?c) -> (?a rdfs:range ?c)]
+[scm_rng2: (?a rdfs:range ?b) (?c rdfs:subPropertyOf ?a) -> (?c rdfs:range ?b)]
+
+[scm_hv: (?a owl:hasValue ?b) (?a owl:onProperty ?c)
+    (?d owl:onProperty ?e) notEqual(?c, ?e) (?c rdfs:subPropertyOf ?e)
+    (?d owl:hasValue ?b) notEqual(?a, ?d)
+    -> (?a rdfs:subClassOf ?d)]
+[scm_svf1: (?a owl:someValuesFrom ?b) (?a owl:onProperty ?c)
+    (?d owl:onProperty ?c) (?d owl:someValuesFrom ?e) notEqual(?b, ?e)
+    (?b rdfs:subClassOf ?e) notEqual(?a, ?d)
+    -> (?a rdfs:subClassOf ?d)]
+[scm_svf2: (?a owl:someValuesFrom ?b) (?a owl:onProperty ?c)
+    (?d owl:onProperty ?e) notEqual(?c, ?e) (?c rdfs:subPropertyOf ?e)
+    (?d owl:someValuesFrom ?b) notEqual(?a, ?d)
+    -> (?a rdfs:subClassOf ?d)]
+[scm_avf1: (?a owl:allValuesFrom ?b) (?a owl:onProperty ?c)
+    (?d owl:onProperty ?c) (?d owl:allValuesFrom ?e) notEqual(?b, ?e)
+    (?b rdfs:subClassOf ?e) notEqual(?a, ?d)
+    -> (?a rdfs:subClassOf ?d)]
+[scm_avf2: (?a owl:allValuesFrom ?b) (?a owl:onProperty ?c)
+    (?d owl:onProperty ?e) notEqual(?c, ?e) (?c rdfs:subPropertyOf ?e)
+    (?d owl:allValuesFrom ?b) notEqual(?a, ?d)
+    -> (?d rdfs:subClassOf ?a)]
+
+[scm_int_1: (?a owl:intersectionOf ?b) -> (?a x:interOf ?b)]
+[scm_int_2: (?a x:interOf ?b) (?b rdf:first ?c) -> (?a rdfs:subClassOf ?c)]
+[scm_int_3: (?a x:interOf ?b) (?b rdf:rest ?d) notEqual(?d, rdf:nil)
+    -> (?a x:interOf ?d)]
+
+[scm_uni_1: (?a owl:unionOf ?b) -> (?a x:unionOf ?b)]
+[scm_uni_2: (?a x:unionOf ?b) (?b rdf:first ?c) -> (?c rdfs:subClassOf ?a)]
+[scm_uni_3: (?a x:unionOf ?b) (?b rdf:rest ?d) notEqual(?d, rdf:nil)
+    -> (?a x:unionOf ?d)]

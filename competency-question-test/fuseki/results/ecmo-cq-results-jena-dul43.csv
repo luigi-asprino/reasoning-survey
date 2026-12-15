@@ -1,0 +1,156 @@
+CQ,test,polarity,expected,least profile (Appendix D),none,transitive,rdfs,owl-micro,owl-mini,owl,compiled
+CQ-BIO-N01,sparql_ask,negative,false,None,no,no,no,no,timeout,timeout,no
+CQ-BIO-N02,sparql_ask,negative,false,RDFS,no,no,no,no,timeout,timeout,no
+CQ-BIO-P01,sparql_select,positive,non_empty,RDFS-Plus,206 rows,206 rows,206 rows,206 rows,timeout,timeout,206 rows
+CQ-BIO-P02,sparql_select,positive,non_empty,RDFS-Plus,1 rows,1 rows,1 rows,timeout,timeout,timeout,47 rows
+CQ-BIO-P03,sparql_select,positive,non_empty,RDFS,0 rows,0 rows,357 rows,357 rows,timeout,timeout,357 rows
+CQ-BIO-P04,sparql_select,positive,non_empty,None,272 rows,272 rows,272 rows,272 rows,timeout,timeout,272 rows
+CQ-BIO-P05,sparql_select,positive,non_empty,RDFS-Plus,31 rows,31 rows,31 rows,31 rows,timeout,timeout,31 rows
+CQ-BIO-P06,sparql_select,positive,non_empty,RDFS,11 rows,11 rows,11 rows,11 rows,timeout,timeout,11 rows
+CQ-CAP-N01,sparql_ask,negative,false,RDFS,no,no,no,timeout,timeout,not run,no
+CQ-CAP-N02,sparql_ask,negative,false,RDFS-Plus,no,no,yes,timeout,not run,not run,yes
+CQ-CAP-N03,sparql_ask,negative,false,RDFS-Plus,no,no,no,no,not run,not run,no
+CQ-CAP-P01,sparql_select,positive,non_empty,RDFS-Plus,6 rows,6 rows,48 rows,timeout,not run,not run,50 rows
+CQ-CAP-P02,sparql_select,positive,non_empty,RDFS-Plus,2 rows,2 rows,2 rows,2 rows,not run,not run,2 rows
+CQ-CAP-P03,sparql_select,positive,non_empty,RDFS-Plus,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-CAP-P04,sparql_select,positive,non_empty,RDFS-Plus,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-CAP-P05,sparql_select,positive,non_empty,RDFS-Plus,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-CAP-P06,sparql_select,positive,non_empty,RDFS-Plus,0 rows,0 rows,1 rows,timeout,not run,not run,1 rows
+CQ-CAP-P07,sparql_select,positive,non_empty,RDFS-Plus,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-DIS-N01,sparql_ask,negative,false,None,no,no,no,no,not run,not run,no
+CQ-DIS-N02,sparql_ask,negative,false,None,no,no,no,no,not run,not run,no
+CQ-DIS-N03,sparql_ask,negative,false,OWL 2 RL,no,no,no,no,not run,not run,no
+CQ-DIS-P01,sparql_select,positive,non_empty,OWL 2 RL,2 rows,2 rows,2 rows,timeout,not run,not run,2 rows
+CQ-DIS-P02,sparql_select,positive,non_empty,OWL 2 RL,2 rows,2 rows,2 rows,timeout,not run,not run,2 rows
+CQ-DIS-P03,sparql_select,positive,non_empty,OWL 2 RL,4 rows,4 rows,4 rows,timeout,not run,not run,4 rows
+CQ-DIS-P04,sparql_select,positive,non_empty,RDFS-Plus,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-DIS-P05,sparql_select,positive,non_empty,OWL 2 RL,4 rows,4 rows,4 rows,timeout,not run,not run,4 rows
+CQ-DIS-P07,sparql_select,positive,non_empty,RDFS-Plus,2 rows,2 rows,2 rows,2 rows,not run,not run,2 rows
+CQ-DRV-N01,shacl,negative,violation,SHACL validation,1 violations,1 violations,1 violations,1 violations,not run,not run,1 violations
+CQ-DRV-N02,sparql_ask,negative,false,OWL 2 RL,no,no,no,no,not run,not run,no
+CQ-DRV-N03,sparql_ask,negative,false,RDFS,no,no,no,no,not run,not run,no
+CQ-DRV-P01,sparql_select,positive,non_empty,RDFS-Plus,12 rows,12 rows,12 rows,12 rows,not run,not run,12 rows
+CQ-DRV-P02,sparql_select,positive,non_empty,None,3 rows,3 rows,3 rows,3 rows,not run,not run,3 rows
+CQ-DRV-P03,sparql_select,positive,non_empty,RDFS-Plus,2 rows,2 rows,2 rows,2 rows,not run,not run,2 rows
+CQ-DRV-P04,sparql_select,positive,non_empty,RDFS-Plus,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-DRV-P05,sparql_select,positive,non_empty,RDFS-Plus,0 rows,0 rows,0 rows,0 rows,not run,not run,0 rows
+CQ-DRV-P06,sparql_select,positive,non_empty,RDFS-Plus,3 rows,3 rows,3 rows,3 rows,not run,not run,3 rows
+CQ-EXV-N01,sparql_ask,negative,false,RDFS-Plus,no,no,yes,yes,not run,not run,yes
+CQ-EXV-N02,shacl,negative,violation,SHACL validation,0 violations,0 violations,0 violations,timeout,not run,not run,0 violations
+CQ-EXV-N03,sparql_ask,negative,false,RDFS,no,no,no,no,not run,not run,no
+CQ-EXV-P01,sparql_select,positive,non_empty,RDFS-Plus,2 rows,2 rows,4 rows,4 rows,not run,not run,4 rows
+CQ-EXV-P02,sparql_select,positive,non_empty,None,7 rows,7 rows,7 rows,timeout,not run,not run,15 rows
+CQ-EXV-P03,sparql_select,positive,non_empty,RDFS,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-EXV-P04,sparql_select,positive,non_empty,RDFS-Plus,1 rows,1 rows,5 rows,timeout,not run,not run,5 rows
+CQ-EXV-P05,sparql_select,positive,non_empty,RDFS,2 rows,2 rows,2 rows,timeout,not run,not run,2 rows
+CQ-EXV-P06,sparql_select,positive,non_empty,RDFS-Plus,2 rows,2 rows,4 rows,timeout,not run,not run,4 rows
+CQ-EXV-P07,sparql_select,positive,non_empty,RDFS-Plus,0 rows,0 rows,1 rows,timeout,not run,not run,1 rows
+CQ-FOUND-N01,shacl,negative,violation,SHACL validation,13 violations,13 violations,13 violations,timeout,not run,not run,13 violations
+CQ-FOUND-N03,sparql_ask,negative,false,RDFS-Plus,no,no,no,no,not run,not run,no
+CQ-FOUND-P01,sparql_select,positive,non_empty,None,10 rows,10 rows,10 rows,10 rows,not run,not run,10 rows
+CQ-FOUND-P02,sparql_select,positive,non_empty,None,5 rows,5 rows,5 rows,5 rows,not run,not run,5 rows
+CQ-FOUND-P03,sparql_select,positive,non_empty,RDFS-Plus,3 rows,3 rows,3 rows,3 rows,not run,not run,3 rows
+CQ-FOUND-P04,sparql_select,positive,non_empty,RDFS-Plus,1 rows,1 rows,1 rows,timeout,not run,not run,163 rows
+CQ-FOUND-P05,sparql_select,positive,non_empty,RDFS-Plus,0 rows,0 rows,55 rows,timeout,not run,not run,55 rows
+CQ-FOUND-P06,sparql_select,positive,non_empty,RDFS-Plus,4 rows,4 rows,4 rows,4 rows,not run,not run,4 rows
+CQ-FOUND-P07,sparql_select,positive,non_empty,None,2 rows,2 rows,2 rows,2 rows,not run,not run,2 rows
+CQ-GOV-N01,sparql_ask,negative,false,RDFS,no,no,no,no,not run,not run,no
+CQ-GOV-N02,shacl,negative,violation,SHACL validation,1 violations,1 violations,1 violations,1 violations,not run,not run,1 violations
+CQ-GOV-N03,sparql_ask,negative,false,RDFS,no,no,no,no,not run,not run,no
+CQ-GOV-P01,sparql_select,positive,non_empty,None,4 rows,4 rows,4 rows,4 rows,not run,not run,4 rows
+CQ-GOV-P02,sparql_select,positive,non_empty,RDFS,0 rows,0 rows,0 rows,0 rows,not run,not run,0 rows
+CQ-GOV-P03,sparql_select,positive,non_empty,None,4 rows,4 rows,4 rows,4 rows,not run,not run,4 rows
+CQ-GOV-P04,sparql_select,positive,non_empty,RDFS,2 rows,2 rows,2 rows,2 rows,not run,not run,2 rows
+CQ-GOV-P05,sparql_select,positive,non_empty,None,3 rows,3 rows,3 rows,3 rows,not run,not run,3 rows
+CQ-GOV-P06,sparql_select,positive,non_empty,None,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-GOV-P07,sparql_select,positive,non_empty,None,3 rows,3 rows,3 rows,3 rows,not run,not run,3 rows
+CQ-GOV-P08,sparql_select,positive,non_empty,RDFS,0 rows,0 rows,0 rows,0 rows,not run,not run,0 rows
+CQ-HAZ-N01,sparql_ask,negative,false,OWL 2 RL,yes,yes,no,timeout,not run,not run,no
+CQ-HAZ-N02,sparql_ask,negative,false,RDFS,no,no,no,timeout,not run,not run,no
+CQ-HAZ-N03,shacl,negative,violation,SHACL validation,4 violations,4 violations,8 violations,timeout,not run,not run,8 violations
+CQ-HAZ-N04,sparql_ask,negative,false,RDFS-Plus,no,no,no,timeout,not run,not run,no
+CQ-HAZ-P01,sparql_select,positive,non_empty,RDFS-Plus,4 rows,4 rows,6 rows,timeout,not run,not run,6 rows
+CQ-HAZ-P02,sparql_select,positive,non_empty,None,10 rows,22 rows,22 rows,32 rows,not run,not run,10 rows
+CQ-HAZ-P03,sparql_select,positive,non_empty,RDFS-Plus,3 rows,3 rows,9 rows,timeout,not run,not run,9 rows
+CQ-HAZ-P04,sparql_select,positive,non_empty,RDFS-Plus,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-HAZ-P05,sparql_select,positive,non_empty,RDFS-Plus,2 rows,2 rows,2 rows,2 rows,not run,not run,2 rows
+CQ-HAZ-P06,sparql_select,positive,non_empty,RDFS-Plus,6 rows,6 rows,6 rows,6 rows,not run,not run,6 rows
+CQ-HAZ-P07,sparql_select,positive,non_empty,RDFS-Plus,1 rows,1 rows,1 rows,timeout,not run,not run,1 rows
+CQ-HAZ-P08,sparql_select,positive,non_empty,None,15 rows,15 rows,26 rows,timeout,not run,not run,26 rows
+CQ-HERA-N01,shacl,negative,violation,SHACL validation,0 violations,0 violations,0 violations,0 violations,not run,not run,0 violations
+CQ-HERA-N02,sparql_ask,negative,false,OWL 2 RL,no,no,no,no,not run,not run,yes
+CQ-HERA-N03,sparql_ask,negative,false,RDFS-Plus,no,no,no,no,not run,not run,no
+CQ-HERA-P01,sparql_select,positive,non_empty,OWL 2 RL,1 rows,1 rows,1 rows,1 rows,not run,not run,57 rows
+CQ-HERA-P02,sparql_select,positive,non_empty,RDFS-Plus,13 rows,13 rows,13 rows,13 rows,not run,not run,13 rows
+CQ-HERA-P03,sparql_select,positive,non_empty,RDFS,3 rows,3 rows,388 rows,388 rows,not run,not run,388 rows
+CQ-HERA-P04,sparql_select,positive,non_empty,RDFS-Plus,8 rows,8 rows,8 rows,8 rows,not run,not run,8 rows
+CQ-HERA-P05,sparql_select,positive,non_empty,RDFS-Plus,3 rows,3 rows,3 rows,3 rows,not run,not run,3 rows
+CQ-HERA-P06,sparql_select,positive,non_empty,RDFS-Plus,13 rows,13 rows,13 rows,13 rows,not run,not run,13 rows
+CQ-HERA-P07,sparql_select,positive,non_empty,None,12 rows,24 rows,24 rows,36 rows,not run,not run,12 rows
+CQ-IMP-N01,sparql_ask,negative,false,RDFS,no,no,no,no,not run,not run,no
+CQ-IMP-N02,sparql_select,negative,empty,None,0 rows,0 rows,0 rows,0 rows,not run,not run,0 rows
+CQ-IMP-N03,shacl,negative,violation,SHACL validation,1 violations,1 violations,3 violations,timeout,not run,not run,3 violations
+CQ-IMP-P01,sparql_select,positive,non_empty,RDFS-Plus,3 rows,3 rows,6 rows,timeout,not run,not run,7 rows
+CQ-IMP-P02,sparql_select,positive,non_empty,RDFS-Plus,4 rows,4 rows,4 rows,timeout,not run,not run,4 rows
+CQ-IMP-P03,sparql_select,positive,non_empty,None,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-IMP-P04,sparql_select,positive,non_empty,RDFS-Plus,1 rows,1 rows,2 rows,timeout,not run,not run,2 rows
+CQ-IMP-P05,sparql_select,positive,non_empty,RDFS-Plus,4 rows,4 rows,4 rows,timeout,not run,not run,4 rows
+CQ-IMP-P06,sparql_select,positive,non_empty,RDFS-Plus,0 rows,0 rows,2 rows,timeout,not run,not run,2 rows
+CQ-IMP-P07,sparql_select,positive,non_empty,RDFS-Plus,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-INS-N01,shacl,negative,violation,SHACL validation,0 violations,0 violations,0 violations,timeout,not run,not run,0 violations
+CQ-INS-N02,shacl,negative,violation,SHACL validation,4 violations,4 violations,4 violations,timeout,not run,not run,4 violations
+CQ-INS-N03,sparql_ask,negative,false,RDFS-Plus,no,no,no,no,not run,not run,no
+CQ-INS-P01,sparql_select,positive,non_empty,RDFS-Plus,4 rows,4 rows,4 rows,4 rows,not run,not run,4 rows
+CQ-INS-P02,sparql_select,positive,non_empty,RDFS-Plus,3 rows,3 rows,3 rows,6 rows,not run,not run,6 rows
+CQ-INS-P03,sparql_select,positive,non_empty,None,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-INS-P04,sparql_select,positive,non_empty,RDFS,1 rows,1 rows,1 rows,timeout,not run,not run,5 rows
+CQ-INS-P05,sparql_select,positive,non_empty,RDFS,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-INS-P06,sparql_select,positive,non_empty,RDFS-Plus,1 rows,1 rows,1 rows,3 rows,not run,not run,3 rows
+CQ-INS-P07,sparql_select,positive,non_empty,RDFS,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-INS-P08,sparql_select,positive,non_empty,RDFS-Plus,4 rows,4 rows,4 rows,timeout,not run,not run,8 rows
+CQ-PH-N01,sparql_ask,negative,false,RDFS,no,no,no,no,not run,not run,no
+CQ-PH-N02,shacl,negative,violation,SHACL validation,0 violations,0 violations,0 violations,0 violations,not run,not run,0 violations
+CQ-PH-N03,sparql_ask,negative,false,RDFS-Plus,yes,yes,yes,yes,not run,not run,yes
+CQ-PH-P01,sparql_select,positive,non_empty,RDFS-Plus,0 rows,0 rows,363 rows,365 rows,not run,not run,365 rows
+CQ-PH-P02,sparql_select,positive,non_empty,RDFS-Plus,41 rows,41 rows,174 rows,174 rows,not run,not run,174 rows
+CQ-PH-P03,sparql_select,positive,non_empty,OWL 2 RL,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-PH-P04,sparql_select,positive,non_empty,RDFS,3 rows,3 rows,388 rows,388 rows,not run,not run,388 rows
+CQ-PH-P05,sparql_select,positive,non_empty,RDFS-Plus,12 rows,12 rows,12 rows,12 rows,not run,not run,12 rows
+CQ-PH-P07,sparql_select,positive,non_empty,RDFS,0 rows,0 rows,1 rows,timeout,not run,not run,156 rows
+CQ-RES-N01,sparql_ask,negative,false,RDFS,no,no,no,no,not run,not run,no
+CQ-RES-N02,shacl,negative,violation,SHACL validation,0 violations,0 violations,0 violations,0 violations,not run,not run,0 violations
+CQ-RES-N03,sparql_ask,negative,false,RDFS,no,no,no,no,not run,not run,no
+CQ-RES-P01,sparql_select,positive,non_empty,None,16 rows,16 rows,16 rows,16 rows,not run,not run,16 rows
+CQ-RES-P02,sparql_select,positive,non_empty,None,7 rows,7 rows,7 rows,7 rows,not run,not run,7 rows
+CQ-RES-P03,sparql_select,positive,non_empty,None,4 rows,4 rows,4 rows,4 rows,not run,not run,4 rows
+CQ-RES-P04,sparql_select,positive,non_empty,RDFS,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-RES-P05,sparql_select,positive,non_empty,RDFS-Plus,1 rows,1 rows,2 rows,2 rows,not run,not run,2 rows
+CQ-RES-P06,sparql_select,positive,non_empty,RDFS,1 rows,1 rows,2 rows,2 rows,not run,not run,2 rows
+CQ-RES-P07,sparql_select,positive,non_empty,RDFS-Plus,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-RES-P08,sparql_select,positive,non_empty,RDFS,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-RISK-N01,sparql_ask,negative,false,None,no,no,no,no,not run,not run,no
+CQ-RISK-N02,sparql_ask,negative,false,OWL 2 RL,yes,yes,yes,timeout,not run,not run,yes
+CQ-RISK-N03,sparql_ask,negative,false,RDFS-Plus,no,no,no,no,not run,not run,no
+CQ-RISK-N04,sparql_select,negative,non_empty,OWL 2 RL,1 rows,1 rows,1 rows,timeout,not run,not run,1 rows
+CQ-RISK-P01,sparql_select,positive,non_empty,OWL 2 RL,2 rows,2 rows,4 rows,timeout,not run,not run,4 rows
+CQ-RISK-P02,sparql_select,positive,non_empty,None,1 rows,1 rows,1 rows,timeout,not run,not run,1 rows
+CQ-RISK-P03,sparql_select,positive,non_empty,RDFS-Plus,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-RISK-P04,sparql_select,positive,non_empty,RDFS-Plus,3 rows,3 rows,3 rows,3 rows,not run,not run,3 rows
+CQ-RISK-P05,sparql_select,positive,non_empty,OWL 2 RL,6 rows,6 rows,10 rows,timeout,not run,not run,10 rows
+CQ-RISK-P06,sparql_select,positive,non_empty,RDFS-Plus,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-RISK-P07,sparql_select,positive,non_empty,RDFS-Plus,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows
+CQ-X-N01,sparql_ask,negative,false,OWL 2 RL,no,no,no,timeout,not run,not run,no
+CQ-X-N02,sparql_ask,negative,false,RDFS,no,no,no,timeout,not run,not run,no
+CQ-X-N03,shacl,negative,violation,SHACL validation,1 violations,1 violations,1 violations,1 violations,not run,not run,1 violations
+CQ-X-N04,sparql_select,negative,empty,None,0 rows,0 rows,0 rows,0 rows,not run,not run,0 rows
+CQ-X-N05,sparql_select,negative,empty,OWL 2 RL,0 rows,0 rows,0 rows,0 rows,not run,not run,0 rows
+CQ-X-N06,shacl,negative,violation,SHACL validation,0 violations,0 violations,0 violations,timeout,not run,not run,0 violations
+CQ-X-P01,sparql_select,positive,non_empty,RDFS-Plus,7 rows,7 rows,7 rows,7 rows,not run,not run,7 rows
+CQ-X-P02,sparql_select,positive,non_empty,OWL 2 RL,0 rows,0 rows,12 rows,12 rows,not run,not run,12 rows
+CQ-X-P03,sparql_select,positive,non_empty,OWL 2 RL,0 rows,0 rows,1 rows,timeout,not run,not run,1 rows
+CQ-X-P04,sparql_select,positive,non_empty,RDFS-Plus,0 rows,0 rows,0 rows,0 rows,not run,not run,0 rows
+CQ-X-P05,sparql_select,positive,non_empty,RDFS-Plus,4 rows,4 rows,4 rows,4 rows,not run,not run,4 rows
+CQ-X-P06,sparql_select,positive,non_empty,RDFS-Plus,0 rows,0 rows,0 rows,1 rows,not run,not run,1 rows
+CQ-X-P07,sparql_select,positive,non_empty,OWL 2 RL,0 rows,0 rows,0 rows,0 rows,not run,not run,1 rows
+CQ-X-P08,sparql_select,positive,non_empty,OWL 2 RL,0 rows,0 rows,6 rows,timeout,not run,not run,6 rows
+CQ-X-P09,sparql_select,positive,non_empty,OWL 2 RL,1 rows,1 rows,1 rows,1 rows,not run,not run,1 rows

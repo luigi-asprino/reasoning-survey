@@ -1,0 +1,13 @@
+# Regole owl:sameAs: il .pie di GraphDB NON le contiene perche' GraphDB gestisce
+# sameAs internamente (classi di equivalenza). In Jena vanno materializzate.
+# ATTENZIONE: possono far esplodere il numero di triple. Caricale solo se servono.
+@prefix rdf:  <http://www.w3.org/1999/02/22-rdf-syntax-ns#>.
+@prefix owl:  <http://www.w3.org/2002/07/owl#>.
+
+[eq_sym:   (?x owl:sameAs ?y) notLiteral(?y) -> (?y owl:sameAs ?x)]
+[eq_trans: (?x owl:sameAs ?y) (?y owl:sameAs ?z) -> (?x owl:sameAs ?z)]
+[eq_rep_s: (?s owl:sameAs ?s2) notLiteral(?s2) (?s ?p ?o) -> (?s2 ?p ?o)]
+[eq_rep_p: (?p owl:sameAs ?p2) notLiteral(?p2) (?s ?p ?o) -> (?s ?p2 ?o)]
+[eq_rep_o: (?o owl:sameAs ?o2) (?s ?p ?o) -> (?s ?p ?o2)]
+# eq-ref (riflessivita'), opzionale e molto costosa:
+# [eq_ref_s: (?s ?p ?o) -> (?s owl:sameAs ?s)]
